@@ -4,7 +4,7 @@ Comparative genomics workflow for *Erwinia* assemblies (`ncbi_dataset/data/GCA_*
 
 ## Workflow
 
-![Workflow](docs/workflow.png)[cite: 5]
+![Workflow](docs/workflow diagram.jpeg)
 
 ## Roadmap at a Glance
 
