@@ -1,6 +1,6 @@
 # Erwinia Defense Systems & MGEs
 
-Comparative genomics workflow for *Erwinia* assemblies (`ncbi_dataset/data/GCA_*`), pairing genome quality control, anti-phage defense profiling, plasmid and mobile genetic element (MGE) characterization, viral/phage clustering, and downstream R analysis[cite: 1, 2, 5].
+Comparative genomics workflow for *Erwinia* assemblies (`ncbi_dataset/data/GCA_*`), pairing genome quality control, anti-phage defense profiling, plasmid and mobile genetic element (MGE) characterization, viral/phage clustering, and downstream R analysis.
 
 ## Workflow
 
