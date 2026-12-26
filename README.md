@@ -18,7 +18,7 @@ Comparative genomics workflow for *Erwinia* assemblies (`ncbi_dataset/data/GCA_*
 | 3 | Viral / Phage | **geNomad** | Virus / provirus & MGE screening | `scripts/05_genomad.sh` | Candidate viral sequences & taxonomy |
 | 4 | Viral QC | **CheckV** | Viral completeness, host trimming & quality tiers | `scripts/06_checkv.sh` | Quality summary & filtered viral set |
 | 5 | Viral Taxonomy | **vConTACT3** | Viral OTUs (vOTUs) & viral clusters (VCs) | `scripts/07_vcontact3.sh` | Network clusters & vOTU assignments |
-| 6 | Integration | **R Analysis** | Cross-table synthesis, stats & figures | `R/*.R` | Summary tables & figures |
+| 6 | Integration | **R Analysis** | Cross-table synthesis, stats & figures | `R/*.R` | Summary tables & figures, Statistics (p-value)|
 
 ## Repository Layout
 
